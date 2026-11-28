@@ -22,11 +22,12 @@ vim.api.nvim_create_autocmd("FileType", {
 		local available_langs = require("nvim-treesitter").get_available()
 		local is_available = vim.tbl_contains(available_langs, lang)
 		if is_available then
-      if not vim.tbl_contains(require("nvim-treesitter").get_installed(), lang) then
-        vim.notify("Installing tree-sitter parser for " .. lang .. "...", vim.log.levels.INFO)
-      end
+			if not vim.tbl_contains(require("nvim-treesitter").get_installed(), lang) then
+				vim.notify("Installing tree-sitter parser for " .. lang .. "...", vim.log.levels.INFO)
+			end
 			require("nvim-treesitter").install(lang):wait()
 			vim.treesitter.start()
+			vim.bo[ev.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
 		end
 	end,
 })

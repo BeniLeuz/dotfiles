@@ -2,7 +2,7 @@ vim.pack.add({
 	{ src = "https://github.com/barreiroleo/ltex_extra.nvim", version = "dev" },
 	{ src = "https://github.com/habamax/vim-polar" },
 	{ src = "https://github.com/nvim-lua/plenary.nvim" },
-	{ src = "https://github.com/ThePrimeagen/harpoon", version = "harpoon2" },
+	{ src = "https://github.com/ThePrimeagen/harpoon", version = "48c0b07f2116789b68a3391c0fd9e46f86a0ea55" },
 	{ src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "main" },
 	-- { src = "https://github.com/nvim-telescope/telescope.nvim" },
 	-- { src = "https://github.com/nvim-telescope/telescope-fzf-native.nvim" },
