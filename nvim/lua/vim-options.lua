@@ -7,9 +7,9 @@ vim.o.signcolumn = "yes:1"
 vim.o.numberwidth = 1
 vim.o.number = true
 vim.o.relativenumber = true
-vim.g.mapleader = ' '
+vim.g.mapleader = " "
 vim.g.omni_sql_no_default_maps = 1
-vim.g.maplocalleader = ' '
+vim.g.maplocalleader = " "
 vim.o.statusline = "%#StatusLine#%F %#StatusModified#%m %#StatusRO#%r"
 vim.o.ruler = false
 vim.o.showcmd = false
@@ -37,17 +37,20 @@ vim.o.ignorecase = true
 vim.o.smartcase = true
 vim.o.scrolloff = 8
 vim.o.wrap = false
-vim.o.fillchars = 'eob: '
-vim.o.winborder = 'rounded'
+vim.o.fillchars = "eob: "
+vim.o.winborder = "rounded"
 -- needed for treesitter to highlight properly
 vim.o.termguicolors = true
 vim.o.guicursor = "n-v-c-sm:block,i-ci-ve-t:ver25,r-cr-o:hor20"
 -- auto shot diagnostics for error but rest show with <leader>cd for open_float()
 vim.diagnostic.config({
-  virtual_text = {
-    severity = vim.diagnostic.severity.ERROR
-  },
+	virtual_text = {
+		severity = vim.diagnostic.severity.ERROR,
+	},
 })
 
--- rather would use 
+-- rather would use
 vim.b.man_default_sects = "3,2,3p"
+
+local nvim_bin = vim.fn.fnamemodify(vim.v.progpath, ":h")
+vim.env.PATH = nvim_bin .. ":" .. (vim.env.PATH or "")
