@@ -121,3 +121,10 @@ require("termbuf").setup({
 --   vim.fn.chansend(chan, 'git d -d ' .. remote_branch .. '\n')
 -- end, { desc = 'Git difftool vs upstream' })
 require("vim._core.ui2").enable({})
+
+
+
+-- currently issues without this sadly...
+-- https://github.com/BeniLeuz/dotfiles/issues/30
+-- NVIM_APPNAME=nvim-remote "$HOME/.local/share/nvim-remote/releases/nightly-v0.13.0-linux-x86_64/bin/nvim" .
+
