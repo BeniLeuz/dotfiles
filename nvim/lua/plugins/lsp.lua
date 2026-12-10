@@ -83,7 +83,7 @@ vim.lsp.config("clangd", {
 })
 
 vim.lsp.config("html", {
-	filetypes = { "html", "markdown", "htmldjango", "eruby" },
+	filetypes = { "html", "htmldjango", "eruby" },
 	settings = {
 		html = {
 			format = { indentinnerhtml = true },
